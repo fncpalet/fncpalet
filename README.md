@@ -3,7 +3,7 @@
 
 ### Desarrollador de Aplicaciones Web en formación | Psicólogo
 
-Soy estudiante de **Desarrollo de Aplicaciones Web (DAW)** y estoy construyendo mi camino en el mundo de la programación y el desarrollo de software.
+Soy estudiante de **Desarrollo de Aplicaciones Web (DAW)** y estoy avanzando en mi formación en el mundo de la programación y el desarrollo de software.
 
 Mi formación y experiencia profesional en Psicología me han permitido obtener una perspectiva centrada en las personas, la resolución de problemas y la comprensión de cómo interactuamos con la tecnología.
 
@@ -28,7 +28,7 @@ Actualmente estoy ampliando mis conocimientos en desarrollo web, programación y
 ### Herramientas y entorno de desarrollo
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,idea" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse" />
 </p>
 
 ---
@@ -49,15 +49,6 @@ Actualmente estoy ampliando mis conocimientos en desarrollo web, programación y
 Aquí encontrarás algunos de mis proyectos personales y académicos, donde voy poniendo en práctica los conocimientos adquiridos durante mi formación.
 
 (Actualmente en desarollo el proyecto final de DAW)
-
----
-
-## 📊 Mi actividad en GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&locale=es" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=github_dark&hide_border=true&locale=es" />
-</p>
 
 ---
 
